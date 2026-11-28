@@ -8,7 +8,7 @@ MilGrad is maintained as a single continuously improving beta product. Record ro
 | University discovery | Search, shortlist and official resources for 13 institutions | Implemented in main; expand coverage |
 | Transfer guidance | Official source directory, advisor draft, course filtering | Implemented in main; more verified program mappings planned |
 | Degree requirements | Expand catalog-year-specific templates and prerequisite guidance | Planned |
-| Education benefits | Branch-specific official guidance and user-verified funding scenarios | Planned |
+| Education benefits | Affiliation-based official benefit resources, aid discovery and funding gap calculator | Implemented in main; expand branch-specific guidance |
 | Trust and account lifecycle | Policy approval, signup hook, retention and tested self-service deletion | Open |
 | Release readiness | Browser accessibility, live authentication, account isolation and cloud-save verification | Open |
 | Feedback administration | Private feedback inbox and restricted admin membership | Separate development work; not enabled in main |
