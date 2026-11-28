@@ -12,7 +12,7 @@ MilGrad is maintained as a single continuously improving beta product. Record ro
 | Education benefits | Affiliation-based official benefit resources, funding gap calculator, TA walkthrough, spouse education pathways and scholarship tracker | Implemented in main; expand branch-specific guidance |
 | Trust and account lifecycle | Policy approval, signup hook, retention and tested self-service deletion | Open |
 | Release readiness | Public fictional beta scenarios, private feedback preparation, browser accessibility, live authentication, account isolation and cloud-save verification | Open |
-| Feedback administration | Private submissions, admin inbox, responses, aggregate feedback status counts | Backend and UI implemented; activation gated, admin designation pending |
+| Feedback administration | Private submissions, admin inbox, responses, aggregate feedback status counts | Backend and UI implemented; staging role checks passed, inbox search/filter added; browser verification, production activation and owner admin designation pending |
 | Installable app | Online-only manifest, icon, installation guidance | Implemented in source; actual browser installation pending |
 | Future exploration | Secure transcript workflows, broader institutional data, advanced planning and privacy-conscious platform metrics | Planned; requires privacy and infrastructure decisions |
 
