@@ -2,6 +2,13 @@
 
 MilGrad is continuously maintained as one beta application. Routine updates are recorded by date; historical version names below are retained for traceability. Not every commit has been deployed publicly.
 
+## November 27, 2026 — Occupation, career and education action planning
+
+- Added searchable starter occupation directory with nine source-linked Army and Air Force specialties and handoff to the existing career discovery form. The degree areas are research suggestions, not an official occupation crosswalk; other services and unlisted codes link to O*NET.
+- Added six BLS-linked civilian career examples, typical entry education, four credential-type explanations, and 12 additional official program references (19 total across UMGC, WGU, ASU and AMU).
+- Added a temporary readiness action dashboard with reviewed-step count, next unchecked action, and a plain-text roadmap download including resource links and checklist progress. Added international education guidance for military spouses and other applicants.
+- All five scripts parse; 18 source/isolated logic checks passed, including occupation searches, program filters, IDs, anchors and export integration. Browser downloads, actual layout, official benefit approval and live security remain unverified. No new files needed for hosting or database changes.
+
 ## November 27, 2026 — Admissions navigator and specific program research
 
 - Added a tailored admissions plan with six educational backgrounds, four program levels, three application stages and three records statuses; includes copyable next steps.
