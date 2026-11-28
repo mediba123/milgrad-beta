@@ -2,6 +2,43 @@
 
 MilGrad is continuously maintained as one beta application. Routine updates are recorded by date; historical version names below are retained for traceability. Not every commit has been deployed publicly.
 
+## November 27, 2026 — Academic planning and feedback development batch
+
+Thirty scoped enhancements were implemented in main. These are functional enhancements, not thirty independent releases. Hosting deployment and browser acceptance checks are pending; the feedback UI remains disabled by configuration until privacy review and administrator designation are completed.
+
+1. Create and save multiple future academic sessions.
+2. Assign planned courses to future sessions.
+3. Unassign courses without deleting them.
+4. Enforce session credit capacity.
+5. Flag overlapping session dates.
+6. Remove stale session course references.
+7. Export future session start and end dates as an ICS calendar.
+8. Create and save personal academic deadlines.
+9. Categorize deadlines by registration, funding, exam, graduation or other.
+10. Complete or reopen deadlines.
+11. Filter deadline views by completion status.
+12. Remove individual deadlines.
+13. Export outstanding deadlines as an ICS calendar.
+14. Show upcoming commitments on the overview with days remaining or overdue.
+15. Show tracked course and credit totals by status.
+16. Flag completed-but-unconfirmed courses, unknown levels and pending transfers.
+17. Export all tracked courses to CSV.
+18. Export unconfirmed courses to a separate CSV.
+19. Edit course details without changing course identifiers.
+20. Create personal degree requirements from an official audit.
+21. Mark requirements satisfied with explicit verification and reopen them.
+22. Categorize and filter personal degree requirements.
+23. Display personal requirement completion progress.
+24. Estimate a weighted course grade.
+25. Calculate the remaining grade needed to reach a target.
+26. Estimate cumulative GPA on a 4.0 scale.
+27. Compare course load against study-hour and school limits.
+28. Integrate a consent-based student feedback submission form (gated).
+29. Integrate private student submission history and status tracking (gated).
+30. Integrate a restricted administrator feedback inbox, status changes and filtering (gated).
+
+Saved sessions, deadlines and personal requirements use the existing account plan JSON with bounded fields and backward-compatible parsing. No additional Supabase project or paid service was created. The previously installed production feedback and administrator tables are reused. Existing policy version and account deletion gates are unchanged. Syntax parsing passed for all eleven inline scripts; runtime and cloud sync tests remain pending. Calendar identifiers are validated and course tracker entries are capped at the existing saved-plan limit.
+
 ## November 27, 2026 — Education benefits and financial aid
 
 - Added military-affiliation filters and official education-benefit resources for service members, Guard/Reserve, veterans, spouses, dependents and other students.
