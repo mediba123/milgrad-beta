@@ -24,7 +24,7 @@ The project is free during beta. It is an independent initiative, not an officia
 | SmartPath | Compare estimated faster, lower-cost and balanced scenarios and graduation timelines. |
 | School exploration | Search and shortlist 13 universities, review official transfer resources and use the UMGC pilot degree template. |
 | Academic planner | Plan coursework, deadlines, study workload and personalized academic actions. |
-| Education funding | Compare affordability, tuition assistance estimates and benefit-related tasks. |
+| Education funding | Compare affordability, explore official military education benefits and calculate funding gaps with user-confirmed aid. |
 | Account management | Sign in, manage profile details, request email changes and update passwords. |
 | Export and feedback | Generate planning reports and share feedback manually. |
 
