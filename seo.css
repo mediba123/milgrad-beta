@@ -2,3 +2,6 @@
 
 /* In-page navigation must not inherit white header links. */
 main nav{margin:20px 0;padding:0;max-width:none;line-height:1.65}main nav a{color:var(--teal);text-decoration:underline;text-underline-offset:3px}main nav a:focus-visible{outline:3px solid var(--navy);outline-offset:3px}
+
+/* Visible breadcrumb matching structured data. */
+main nav.seo-breadcrumb{display:flex;align-items:center;flex-wrap:wrap;gap:6px;font-size:14px;margin:0 0 18px;color:#42595b;line-height:1.5}main nav.seo-breadcrumb a{font-weight:600}main nav.seo-breadcrumb [aria-current=page]{overflow-wrap:anywhere}@media print{main nav.seo-breadcrumb{display:none}}
