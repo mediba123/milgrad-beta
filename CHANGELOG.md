@@ -2,6 +2,15 @@
 
 MilGrad is continuously maintained as one beta application. Routine updates are recorded by date; historical version names below are retained for traceability. Not every commit has been deployed publicly.
 
+## November 27, 2026 — Education discovery and readiness hub
+
+- Added a public no-account-needed readiness assessment with personalized ordered steps, affiliation-aware official guidance, copyable roadmap and study-hour planning.
+- Added seven career interest directions, official military occupation search links, eight-step admissions checklist, ten military and family affiliation guides and six branch commissioning reference cards.
+- Added a selected five-school program research directory with interest and learning-format filters, and a two-school quote comparison using user-entered charges, confirmed applicable non-loan aid and officially applied transfer credits.
+- Added a searchable 25-term education glossary. Public guidance is plain-language and does not claim to determine eligibility, accreditation, official transfer decisions or commissioning selection.
+- Linked the hub from the homepage, Education Navigator and public education/funding guides; updated sitemap and production deployment allowlist. No new database or service; assessment and comparison answers remain in page memory.
+- Source syntax and static integration checks passed; browser and production deployment remain pending. School matching is a limited research shortlist, not verified comprehensive degree-level matching.
+
 ## November 27, 2026 — New duty station education starter guide
 
 - Added a public, no-account-needed education center finder with 18 selected office references, location and branch filters, former installation-name aliases, official office links and MilitaryINSTALLATIONS / Army ACES fallback directories.
