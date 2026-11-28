@@ -2,6 +2,14 @@
 
 MilGrad is continuously maintained as one beta application. Routine updates are recorded by date; historical version names below are retained for traceability. Not every commit has been deployed publicly.
 
+## November 28, 2026 — Feedback administration and staging checks
+
+- Improved signed-in feedback inbox with category/status filtering, search by report reference, subject and message, clearer timestamps and report references. Search covers the latest 100 loaded reports.
+- Read-only production policy review confirmed feedback RLS and denied anonymous read/insert/update; no production administrator or feedback rows were present at review time. Production submission flag remains disabled.
+- Exercised existing staging database permissions with temporary fictional users in a rolled-back transaction: own-report submission/read, cross-account denial, non-admin update/summary denial, admin status/reply and summary, and denial of other users' student plans. Verified zero remaining fixture rows.
+- Enabled feedback only in the isolated staging configuration file in main. This is source configuration, not a deployed staging browser test. No new tables or production database writes. Fifteen scripts parse and 11 isolated/static inbox checks passed.
+- Production activation requires owner-designated administrator, browser verification and approved data-handling/retention arrangements.
+
 ## November 28, 2026 — Beta usability and first-semester support
 
 - Added public beta testing with five fictional student scenarios, structured feedback preparation, manual private sharing and no new storage or network submission.
