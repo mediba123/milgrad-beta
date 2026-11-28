@@ -37,6 +37,13 @@ Source logic checks are not end-to-end browser or live security tests.
 - [ ] Verify occupation-to-career form handoff, action dashboard updates, text download contents, clipboard and mobile layout in real browsers.
 - [ ] Verify wider deployment and authenticated account isolation before broadening invitations.
 
+## November 27, 2026 — integrated beginner journey checks
+
+- [x] Seven hub scripts parse; unique IDs, all seven priority sections, and same-page/cross-page anchor targets verified against source.
+- [x] Twenty-one isolated/static checks after fixing exact-code search: beginner, spouse, veteran, commissioning, graduation, records and deduplication routes; school ranking, unknowns, over-budget, excess aid, missing costs and failed degree; six-branch coverage, record count, branch-separated CS rating, Space Force title and no-match; static IDs, priority sections and anchor targets.
+- [ ] Real browser checks: guided-to-readiness handoff, school comparison, keyboard and mobile layout, download and clipboard. Live URL retrieval was unavailable through the web access used; source checks do not prove public deployment.
+- [ ] Verify exact deployed commit, official references, authenticated academic planner, account isolation and security before broader invitations.
+
 ## Acceptance checklist
 
 - [ ] New signup and verification with an external test email; duplicate signup handled without revealing account existence.
