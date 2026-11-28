@@ -70,6 +70,13 @@ Source logic checks are not end-to-end browser or live security tests.
 - [ ] Browser verification of new forms, responsive layout, links, dashboard changes after plan edits, account switching and sign-out. Compare GPA against official school transcript and repeat policy; verify course applicability and credential eligibility independently.
 - [ ] Production deployment and end-to-end authenticated checks remain outstanding. No new database or SEO changes.
 
+## November 28, 2026 — Search readiness checks
+
+- [x] 20 source-level SEO checks: unique titles/descriptions for nine pages, canonicals, index directives, viewport, social metadata, sitemap URLs and dates, crawler and staging rules, structured data, visible breadcrumbs, internal discovery links, deployment allowlist, favicon and fragment targets. All 32 inline scripts parse.
+- [ ] Deploy current main to Namecheap, verify HTTPS and HTTP/www redirects, public response status, HTML, robots and sitemap MIME types, absence of server-level noindex, and crawler access to CSS/JS. Protect staging with hosting authentication or appropriate server configuration; robots.txt alone does not prevent indexing or protect sensitive resources.
+- [ ] Verify domain ownership in Google Search Console, submit https://mymilgrad.com/sitemap.xml, inspect homepage and individual guides, request indexing and monitor coverage. Connect Bing Webmaster Tools and submit/import sitemap. Do not treat sitemap submission as a guarantee of indexing or ranking.
+- [ ] Test real mobile rendering, page performance, Core Web Vitals and social previews. The existing SVG favicon is present; a dedicated share image and live image preview validation remain future improvements.
+
 ## Acceptance checklist
 
 - [ ] New signup and verification with an external test email; duplicate signup handled without revealing account existence.
