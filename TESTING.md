@@ -24,6 +24,13 @@ Simulated and owner-reported tests are not independent proof of live backend beh
 
 Source logic checks are not end-to-end browser or live security tests.
 
+## November 27, 2026 — admissions and program research checks
+
+- [x] Four hub scripts parse; static IDs unique and same-page anchors resolve; 42 glossary terms and seven selected program records.
+- [x] Twelve isolated checks: first-time, international, graduate and military admissions; competency-based operations filter and unsupported campus filter; exact budget, over budget, unverified accreditation, missing cost, incompatible degree and aid exceeding charges.
+- [ ] Validate the new navigator, program selection, school-fit form, commissioning questions, glossary and readiness links in desktop and mobile browsers.
+- [ ] Independently verify actual Namecheap deployed commit and official source links; owner reported an earlier hosting update, not deployment of these later changes.
+
 ## Acceptance checklist
 
 - [ ] New signup and verification with an external test email; duplicate signup handled without revealing account existence.
