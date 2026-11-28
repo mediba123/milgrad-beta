@@ -1,4 +1,5 @@
 User-agent: *
+Allow: /
 Disallow: /v71-test/
 
 Sitemap: https://mymilgrad.com/sitemap.xml
