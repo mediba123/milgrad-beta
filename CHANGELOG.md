@@ -2,6 +2,12 @@
 
 MilGrad is continuously maintained as one beta application. Routine updates are recorded by date; historical version names below are retained for traceability. Not every commit has been deployed publicly.
 
+## November 27, 2026 — Permanent product identity
+
+- Standardized public branding to MilGrad, including homepage SEO and social metadata, navigation, feedback copy and public guide calls to action.
+- Retained discreet beta-stage disclosures and existing legal acknowledgments; no changes to policy version, authentication, database configuration, domain, app manifest identity or repository history.
+- Namecheap deployment and live verification pending.
+
 ## November 27, 2026 — Search discovery and public education guides
 
 - Improved the homepage title, meta description, canonical URL, social sharing text, and WebSite structured data.
