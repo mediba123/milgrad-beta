@@ -31,6 +31,12 @@ Source logic checks are not end-to-end browser or live security tests.
 - [ ] Validate the new navigator, program selection, school-fit form, commissioning questions, glossary and readiness links in desktop and mobile browsers.
 - [ ] Independently verify actual Namecheap deployed commit and official source links; owner reported an earlier hosting update, not deployment of these later changes.
 
+## November 27, 2026 — occupation and action planning checks
+
+- [x] All five hub scripts parse; 18 isolated logic and static integration checks passed (occupation queries, service filters, no-match handling, degree filters, record counts, unique IDs, local anchors, download code and reset integration).
+- [ ] Verify occupation-to-career form handoff, action dashboard updates, text download contents, clipboard and mobile layout in real browsers.
+- [ ] Verify wider deployment and authenticated account isolation before broadening invitations.
+
 ## Acceptance checklist
 
 - [ ] New signup and verification with an external test email; duplicate signup handled without revealing account existence.
