@@ -1,0 +1,19 @@
+{
+  "id": "./",
+  "name": "MilGrad",
+  "short_name": "MilGrad",
+  "description": "Military-connected student education planning",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7f6f1",
+  "theme_color": "#102d38",
+  "icons": [
+    {
+      "src": "milgrad-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
