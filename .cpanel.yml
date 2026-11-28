@@ -1,0 +1,18 @@
+---
+deployment:
+  tasks:
+    - >-
+      /bin/bash -c 'set -euo pipefail;
+      cd "$HOME/repositories/milgrad-beta";
+      dest="$HOME/mymilgrad.com/v71-test";
+      test -d "$dest";
+      test ! -L "$HOME/mymilgrad.com";
+      test ! -L "$dest";
+      for f in index.html terms.html privacy.html vendor/supabase.min.js deploy/staging-config.js; do test -s "$f"; done;
+      test ! -L "$dest/vendor";
+      for f in config.js index.html terms.html privacy.html vendor/supabase.min.js; do test ! -L "$dest/$f"; done;
+      /bin/mkdir -p "$dest/vendor";
+      /bin/cp deploy/staging-config.js "$dest/config.js";
+      /bin/cp terms.html privacy.html "$dest/";
+      /bin/cp vendor/supabase.min.js "$dest/vendor/supabase.min.js";
+      /bin/cp index.html "$dest/index.html"'
