@@ -2,6 +2,15 @@
 
 MilGrad is continuously maintained as one beta application. Routine updates are recorded by date; historical version names below are retained for traceability. Not every commit has been deployed publicly.
 
+## November 27, 2026 — Education benefits and financial aid
+
+- Added military-affiliation filters and official education-benefit resources for service members, Guard/Reserve, veterans, spouses, dependents and other students.
+- Added current SpouseWorks Scholarship (formerly MyCAA) terminology and official VA benefit comparison resources.
+- Added a financial-aid gap calculator separating tuition-only aid, flexible aid and personal funds.
+- Added a scholarship and financial-aid resource directory.
+- No new Supabase resources. All new calculator inputs are temporary; no benefit applications are submitted.
+- JavaScript syntax parsing passed; end-to-end browser verification remains pending.
+
 ## November 27, 2026 — University discovery and academic guidance
 
 **Status:** Committed to main; hosting deployment and browser verification pending.
