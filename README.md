@@ -20,10 +20,10 @@ The project is free during beta. It is an independent initiative, not an officia
 | --- | --- |
 | Education guide | Stage-aware guidance for exploring, preparing, enrolling and progressing. |
 | Degree tracker | Organize credit totals, requirements and course progress. |
-| Courses and transfers | Search and filter tracked courses; record confirmed and potential credits separately; prepare advisor requests. |
+| Courses and transfers | Search, edit and export tracked courses; track custom degree requirements, distinguish confirmed and potential credits, and prepare advisor requests. |
 | SmartPath | Compare estimated faster, lower-cost and balanced scenarios and graduation timelines. |
 | School exploration | Search and shortlist 13 universities, review official transfer resources and use the UMGC pilot degree template. |
-| Academic planner | Plan coursework, deadlines, study workload and personalized academic actions. |
+| Academic planner | Plan multiple academic sessions, personal deadlines, study workload, grade and GPA scenarios, and personalized academic actions. |
 | Education funding | Compare affordability, explore official military education benefits and calculate funding gaps with user-confirmed aid. |
 | Account management | Sign in, manage profile details, request email changes and update passwords. |
 | Export and feedback | Generate planning reports and share feedback manually. |
@@ -46,7 +46,7 @@ This is an iterative, AI-assisted software project. The project owner defines pr
 
 ## Release status
 
-MilGrad uses one continuously maintained beta application on `main`. Routine updates are recorded by date in [CHANGELOG.md](CHANGELOG.md), not given new marketing version numbers. Historical versions remain part of the development record. Larger releases may be named separately at the owner's discretion. Namecheap deployment and live verification of the latest code remain pending. Feedback administration is separate and not enabled in production.
+MilGrad uses one continuously maintained beta application on `main`. Routine updates are recorded by date in [CHANGELOG.md](CHANGELOG.md), not given new marketing version numbers. Historical versions remain part of the development record. Larger releases may be named separately at the owner's discretion. Namecheap deployment and live verification of the latest code remain pending. Feedback administration is integrated in the source but remains disabled in production configuration pending privacy review and administrator designation.
 
 Use fictional or non-sensitive academic data during testing. The privacy notice and security controls remain under review. Do not submit transcripts, government identifiers or operational details. This project makes no claim of legal compliance certification or a completed security audit.
 
