@@ -2,6 +2,17 @@
 
 Development milestones; not every historical version was deployed publicly.
 
+## V7.2 — Client-side academic planning
+
+**Status:** Committed to main; Namecheap deployment and browser verification pending.
+
+- Added degree-credit requirement gap checks to the degree tracker.
+- Added a graduation timeline explorer with selectable session workload, breaks and optional estimated end dates.
+- Added a funding affordability comparison based on saved tuition assumptions and a user-entered budget.
+- Added a weekly study-workload comparison based on saved study hours.
+- What-if inputs remain temporary and reset when switching accounts; no new database tables, storage, external requests or paid services are required by these features.
+- Existing student data format and authentication configuration are unchanged. Full browser and live acceptance testing deferred.
+
 ## V7.1 — Privacy and authentication candidate
 
 **Status:** staged; owner reports initial staging site operational. Production release pending.
