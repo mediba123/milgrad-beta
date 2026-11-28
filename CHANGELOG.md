@@ -2,6 +2,14 @@
 
 MilGrad is continuously maintained as one beta application. Routine updates are recorded by date; historical version names below are retained for traceability. Not every commit has been deployed publicly.
 
+## November 27, 2026 — Integrated beginner education journey
+
+- Added a four-question guided entry point with stage-, goal-, affiliation- and obstacle-aware next steps and handoff to the full readiness assessment. Career and affiliation choices also populate program and benefit filters.
+- Expanded the occupation starter directory to 20 references across six branches (Space Force title-only); new Navy, Marine Corps, Coast Guard and Space Force records source-linked. Fixed an exact-code search issue found during verification. Full occupational crosswalk remains external.
+- Added official policy comparison for UMGC, AMU, WGU and ASU; conditional military rates and transfer limitations distinguish quoted costs and applicable credits from advertised rates. Added three-school comparison ranked only by confirmed requirements and quoted-period net cost.
+- Added three dated BLS national wage/outlook examples, beginner college mini-lessons and benefits counseling questions. Existing admissions navigator, commissioning questions, glossary and nine-stage journey remain integrated. No new storage, paid service or deployment files.
+- Seven hub scripts parse and 21 isolated/static checks passed after exact-code fix; cross-page anchors checked against source. Live website could not be retrieved with available web access; browser interaction, accessibility, authenticated security and deployment remain unverified. Do not expand public invitations until release acceptance.
+
 ## November 27, 2026 — Occupation, career and education action planning
 
 - Added searchable starter occupation directory with nine source-linked Army and Air Force specialties and handoff to the existing career discovery form. The degree areas are research suggestions, not an official occupation crosswalk; other services and unlisted codes link to O*NET.
