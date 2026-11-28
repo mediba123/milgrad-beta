@@ -77,6 +77,11 @@ Source logic checks are not end-to-end browser or live security tests.
 - [ ] Verify domain ownership in Google Search Console, submit https://mymilgrad.com/sitemap.xml, inspect homepage and individual guides, request indexing and monitor coverage. Connect Bing Webmaster Tools and submit/import sitemap. Do not treat sitemap submission as a guarantee of indexing or ranking.
 - [ ] Test real mobile rendering, page performance, Core Web Vitals and social previews. The existing SVG favicon is present; a dedicated share image and live image preview validation remain future improvements.
 
+## November 28, 2026 — Student planning and opportunity tools
+
+- [x] 28 isolated/static checks for eight equivalencies, provider/code filters and unsupported schools, eight opportunities and audience/type filtering, degree comparisons and unresolved requirements, date validity and leap-year handling, iCalendar escaping and UTF-8 line folding (stand-in encoder), return-to-study guidance, crosslinks and unique IDs/anchors. 34 inline scripts parse across five pages.
+- [ ] Test mobile and desktop forms, real calendar export/import, navigation and accessibility after Namecheap deployment; verify current school applicability independently. No authenticated browser tests or new production database changes in this phase.
+
 ## Acceptance checklist
 
 - [ ] New signup and verification with an external test email; duplicate signup handled without revealing account existence.
