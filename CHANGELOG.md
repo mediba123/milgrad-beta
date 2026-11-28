@@ -2,6 +2,14 @@
 
 MilGrad is continuously maintained as one beta application. Routine updates are recorded by date; historical version names below are retained for traceability. Not every commit has been deployed publicly.
 
+## November 28, 2026 — Student planning and opportunity tools
+
+- Added a public searchable starter index of eight selected UMGC Sophia, CLEP and DSST equivalencies, checked against published provider/university sources. No mappings are assumed for other institutions; credits remain candidates until accepted against the student's degree audit.
+- Added eight official education, apprenticeship, spouse employment and transition resource references with audience/category/search filters. These are research starting points, not live vacancies or benefit eligibility determinations.
+- Added two-degree comparison with independently entered estimates and career/accreditation review, temporary academic deadline calendar with up to 30 all-day events and iCalendar export, and five return-to-study checklists.
+- Linked the five tools from the education readiness hub. 28 isolated/static checks passed and 34 inline scripts parsed across five pages. The calendar UTF-8 folding test used a stand-in encoder for the isolated runtime; actual browser export/import remains to be tested.
+- No tracking scripts, database tables, persistent browser storage or hosting changes. Visitor reporting can be reviewed via existing Namecheap AWStats; actual traffic totals were not accessible. Mobile performance, dedicated articles and wider browser/accessibility/security verification remain pending.
+
 ## November 28, 2026 — Search discoverability and technical SEO
 
 - Audited all nine public HTML pages; updated unique titles and descriptions, self-referencing HTTPS canonicals, crawler directives, and public-facing metadata. Added consistent Open Graph and Twitter metadata to seven search-focused pages.
