@@ -58,6 +58,12 @@ Source logic checks are not end-to-end browser or live security tests.
 - [ ] Deploy isolated staging frontend and test real sign-in, reporting, reply, status updates and sign-out cleanup with disposable accounts.
 - [ ] Obtain explicit owner account designation, approve feedback data handling/retention, and verify production configuration before enabling live submissions.
 
+## November 28, 2026 — Graduation pathway and affordability checks
+
+- [x] 24 isolated checks: remaining credits, confirmed overlap, workload capacity, three pace scenarios, transfer cap, institutional minimum, zero hours, zero remaining credits, missing and inconsistent audit inputs, unknown transfer duration, confirmed versus conditional funding, excess aid, term pricing, fractional-term rejection, missing quote, optional budget, advisor guidance and all 480 agenda combinations.
+- [x] 8 integration checks: unique graduation-page IDs, internal anchors, three links each from hub and signed-in navigator, target IDs, deployment allowlist, route-to-cost handoff and no persistent storage/network calls in new tool logic. 26 inline scripts parse across the three pages.
+- [ ] Browser-check form entry, invalid input handling, mobile layout, copy fallback, navigation and route-to-cost handoff after deployment. Compare scenario output with official audits and real course sequences; estimated credit capacity is not an approved course plan or graduation date.
+
 ## Acceptance checklist
 
 - [ ] New signup and verification with an external test email; duplicate signup handled without revealing account existence.
