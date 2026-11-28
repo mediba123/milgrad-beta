@@ -2,6 +2,14 @@
 
 MilGrad is continuously maintained as one beta application. Routine updates are recorded by date; historical version names below are retained for traceability. Not every commit has been deployed publicly.
 
+## November 27, 2026 — Admissions navigator and specific program research
+
+- Added a tailored admissions plan with six educational backgrounds, four program levels, three application stages and three records statuses; includes copyable next steps.
+- Added seven selected bachelor’s program references from UMGC and WGU official pages, with field and format filters and explicit no-match handling.
+- Added user-entered school fit checks for exact degree, format, accreditation, transfer review, benefit approval and same-period budget versus written costs and confirmed applicable non-loan aid. Missing answers remain unresolved; no automatic eligibility or accreditation claims.
+- Added branch-specific commissioning counseling questions for three education stages and expanded the plain-language glossary from 25 to 42 terms. Connected readiness roadmap to the deeper tools and ongoing graduation planning. Official O*NET crosswalk is linked rather than integrated.
+- All four scripts parse, unique IDs and local links checked, and 12 isolated admission, program filtering and school fit cases passed. Live browser, deployment and account security verification remain pending. No database changes.
+
 ## November 27, 2026 — Funding and education continuity tools
 
 - Added a seven-service/component TA preparation walkthrough for new and returning students, with eight checklist steps and copyable reports. No hardcoded approval windows or funding limits.
