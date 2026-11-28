@@ -2,6 +2,14 @@
 
 MilGrad is continuously maintained as one beta application. Routine updates are recorded by date; historical version names below are retained for traceability. Not every commit has been deployed publicly.
 
+## November 27, 2026 — New duty station education starter guide
+
+- Added a public, no-account-needed education center finder with 18 selected office references, location and branch filters, former installation-name aliases, official office links and MilitaryINSTALLATIONS / Army ACES fallback directories.
+- Added a first-month education roadmap, Army first-time TA guidance, temporary appointment preparation checklist, and copyable counseling request.
+- Added prominent homepage and Education Navigator links, public guide cross-link, sitemap entry and production deployment allowlist.
+- Location searches and checklist selections are temporary; no new database records, device location permission, or Supabase resources.
+- Directory coverage is selected, not exhaustive; official offices must verify local procedures, appointment availability and eligibility. The public-page script and existing application scripts pass syntax parsing; live deployment and browser testing remain pending.
+
 ## November 27, 2026 — Permanent product identity
 
 - Standardized public branding to MilGrad, including homepage SEO and social metadata, navigation, feedback copy and public guide calls to action.
