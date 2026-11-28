@@ -2,6 +2,15 @@
 
 MilGrad is continuously maintained as one beta application. Routine updates are recorded by date; historical version names below are retained for traceability. Not every commit has been deployed publicly.
 
+## November 27, 2026 — Funding and education continuity tools
+
+- Added a seven-service/component TA preparation walkthrough for new and returning students, with eight checklist steps and copyable reports. No hardcoded approval windows or funding limits.
+- Added four goal-based military spouse education pathways, using current official SpouseWorks (formerly MyCAA), VA and federal aid resources.
+- Added scholarship resource filtering and a temporary tracker for up to 30 user-entered opportunities, deadlines, amounts and statuses. Confirmed totals are self-reported and not award determinations.
+- Added a public study workload calculator comparing one to four equal-load courses from editable duty-day, off-day, buffer and course demand assumptions.
+- Added nine PCS/duty transition and enrollment-status combinations with tailored seven-step checklists, copyable reports and a school message template.
+- Cross-linked from public readiness and duty station guides. No new deployment files, storage or Supabase resources. New scripts parsed successfully; browser and production verification remain pending.
+
 ## November 27, 2026 — Public transfer credit review worksheet
 
 - Added a no-account worksheet on the existing transfer credit guide for up to 40 candidate, pending, reported applicable and rejected/not-applicable learning records, with source, equivalency code, credit amount and requirement category.
