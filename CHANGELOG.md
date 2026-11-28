@@ -1,8 +1,22 @@
 # Changelog
 
-Development milestones; not every historical version was deployed publicly.
+MilGrad is continuously maintained as one beta application. Routine updates are recorded by date; historical version names below are retained for traceability. Not every commit has been deployed publicly.
 
-## V7.2 — Client-side academic planning
+## November 27, 2026 — University discovery and academic guidance
+
+**Status:** Committed to main; hosting deployment and browser verification pending.
+
+- Adopted a single MilGrad beta product label, with dated development updates instead of a new version name for every feature.
+- Expanded school discovery from five to thirteen institutions using official university resource pages.
+- Added school search and a shortlist-only filter, compatible with existing saved school comparisons.
+- Added a categorized transfer resource center, including military transcripts, ACE recommendations, CLEP and DSST.
+- Added an advisor transfer-review message generator; drafts stay in the browser.
+- Added a plan-aware academic action center and course tracker search, source and status filters.
+- Clarified that the per-credit affordability comparison does not model WGU term pricing.
+- No additional Supabase tables, requests, paid services or changes to saved-plan schema.
+- Seven inline JavaScript blocks passed syntax parsing; end-to-end testing remains deferred.
+
+### Earlier planning improvements (historically V7.2)
 
 **Status:** Committed to main; Namecheap deployment and browser verification pending.
 
@@ -15,7 +29,7 @@ Development milestones; not every historical version was deployed publicly.
 
 ## V7.1 — Privacy and authentication candidate
 
-**Status:** staged; owner reports initial staging site operational. Production release pending.
+**Status:** merged into main; production database migration applied. Account deletion and mandatory signup hook remain inactive pending validation.
 
 - Added age-screening interface and signup eligibility attestation.
 - Added draft beta privacy notice and navigation links.
