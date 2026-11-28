@@ -5,16 +5,30 @@ MilGrad is maintained as a single continuously improving beta product. Record ro
 | Area | Focus | Status |
 | --- | --- | --- |
 | Student planning | Multi-session planner, academic deadlines, custom requirements, course editing, grade/GPA scenarios, CSV and calendar exports | Implemented in main; deployment and verification pending |
-| University discovery | Search, shortlist and official resources for 13 institutions; public five-school starter research filter and quote comparison | Implemented in main; expand verified degree-level coverage |
+| University discovery | Search, shortlist and official resources for 13 institutions; public five-school starter research filter and quote comparison | Research shortlist in main; exact degree, budget, transfer policy and accreditation matching remains open |
 | Transfer guidance | Sophia, CLEP and DSST candidates, transcript evaluation, duplicate review and savings scenarios | Expanded in main; more verified mappings planned |
 | Degree requirements | Four UMGC program references, saved catalog year, personal requirements, reviewed prerequisite-aware recommendations | Implemented in main; expand verified institutional and historical catalog coverage |
-| Beginner education discovery | Public readiness roadmap, career interests, admissions, commissioning, glossary, duty-station directory, transfer worksheet, study workload and PCS continuity | Implemented in main; browser verification and expanded coverage pending |
+| Beginner education discovery | Nine-stage student journey, weighted career discovery, obstacle-aware readiness roadmap, admissions, commissioning, glossary, duty-station directory, transfer worksheet, workload and PCS continuity | Implemented in main; browser verification and expanded coverage pending |
 | Education benefits | Affiliation-based official benefit resources, funding gap calculator, TA walkthrough, spouse education pathways and scholarship tracker | Implemented in main; expand branch-specific guidance |
 | Trust and account lifecycle | Policy approval, signup hook, retention and tested self-service deletion | Open |
 | Release readiness | Browser accessibility, live authentication, account isolation and cloud-save verification | Open |
 | Feedback administration | Private submissions, admin inbox, responses, aggregate feedback status counts | Backend and UI implemented; activation gated, admin designation pending |
 | Installable app | Online-only manifest, icon, installation guidance | Implemented in source; actual browser installation pending |
 | Future exploration | Secure transcript workflows, broader institutional data, advanced planning and privacy-conscious platform metrics | Planned; requires privacy and infrastructure decisions |
+
+## Student journey and priorities
+
+1. Arrive at duty station or establish study schedule.
+2. Find education counselor.
+3. Discover career and degree options.
+4. Understand education benefits.
+5. Choose a university.
+6. Evaluate transfer credits.
+7. Build an academic plan.
+8. Complete courses.
+9. Graduate.
+
+Career discovery and readiness are the immediate priorities. The current matching uses self-selected work areas, interests and goals; exact MOS/AFSC/rating crosswalk is an external official research link, not an integrated database. Expand admissions guidance and verified degree-specific school comparisons next. Do not treat source implementation as production verification; broaden invitations only after documented release acceptance.
 
 ## Principles
 
