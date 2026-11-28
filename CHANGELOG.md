@@ -2,6 +2,13 @@
 
 MilGrad is continuously maintained as one beta application. Routine updates are recorded by date; historical version names below are retained for traceability. Not every commit has been deployed publicly.
 
+## November 28, 2026 — Search discoverability and technical SEO
+
+- Audited all nine public HTML pages; updated unique titles and descriptions, self-referencing HTTPS canonicals, crawler directives, and public-facing metadata. Added consistent Open Graph and Twitter metadata to seven search-focused pages.
+- Added WebSite, Organization, WebPage and visible breadcrumb structured data where applicable; expanded homepage tool discovery and cross-links between all six educational guides. Updated sitemap with the seven canonical search-focused URLs and actual modification dates; public crawling allowed, staging path excluded from crawling.
+- Twenty static checks passed, including page metadata, sitemap coverage, structured data parsing, crawlable links, deployment allowlist and internal anchor resolution. 32 inline JavaScript scripts parse.
+- Existing production hosting redirects, response headers, real mobile performance, search engine indexing and webmaster verification remain unverified. No DNS records, search console accounts, database or tracking changes.
+
 ## November 28, 2026 — Academic recovery, civilian transition and career development
 
 - Added 4.0-scale GPA recovery estimates using cumulative GPA-bearing credits, projected grades, required future GPA and attainable target checks. Grade replacement, institutional rounding, academic standing and aid eligibility require school review.
