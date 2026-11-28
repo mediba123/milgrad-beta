@@ -2,6 +2,14 @@
 
 MilGrad is continuously maintained as one beta application. Routine updates are recorded by date; historical version names below are retained for traceability. Not every commit has been deployed publicly.
 
+## November 28, 2026 — Beta usability and first-semester support
+
+- Added public beta testing with five fictional student scenarios, structured feedback preparation, manual private sharing and no new storage or network submission.
+- Added return-to-topics links to nine education sections and corrected guided assessment handoff so old answers do not silently carry over. Existing temporary roadmaps require confirmation before replacement.
+- Added a 16-step first-semester checklist, progress, copy and reset controls; linked it from the education hub.
+- Recorded the prior mobile navigation correction: scoped white links to the dark header, responsive button grid, 48px minimum targets, and color contrast checks.
+- Thirteen isolated/static checks passed; ten scripts across the two changed pages parse. Real-browser checks, current deployment and account security remain outstanding. SEO and Supabase unchanged.
+
 ## November 27, 2026 — Integrated beginner education journey
 
 - Added a four-question guided entry point with stage-, goal-, affiliation- and obstacle-aware next steps and handoff to the full readiness assessment. Career and affiliation choices also populate program and benefit filters.
