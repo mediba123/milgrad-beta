@@ -13,6 +13,17 @@
 
 Simulated and owner-reported tests are not independent proof of live backend behavior.
 
+## November 27, 2026 — public education hub source checks
+
+- [x] Both education hub scripts parse successfully; static IDs are unique and same-page anchor targets exist.
+- [x] Six isolated career-ranking scenarios: matching logistics, switching to tech, civilian goal priority, no selections, experience only, switch with no new direction.
+- [x] Five isolated readiness scenarios: new student, cost barrier, time barrier, transfer student, already enrolled.
+- [ ] Browser interaction, mobile layout, keyboard/screen-reader navigation and clipboard behavior for new public tools.
+- [ ] Confirm public URLs and navigation after Namecheap deployment; verify official links and content accuracy.
+- [ ] Test signed-in academic planner and authentication with two fictional accounts before wider invitations.
+
+Source logic checks are not end-to-end browser or live security tests.
+
 ## Acceptance checklist
 
 - [ ] New signup and verification with an external test email; duplicate signup handled without revealing account existence.
@@ -30,4 +41,4 @@ Record the version, date, environment, expected result, observed result and pass
 
 ## Release gate
 
-Keep V7.1 in its development branch until acceptance checks and owner approval are complete. Production deployment requires a separate hosting update unless automation is configured. Preserve a private rollback copy of the stable release.
+Maintain routine development on main. Keep unverified sensitive features gated; before expanding invitations, complete acceptance checks and owner approval. Production deployment requires a separate hosting update unless automation is configured. Preserve a private rollback copy of the stable release.
