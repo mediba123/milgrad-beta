@@ -5,10 +5,10 @@ MilGrad is maintained as a single continuously improving beta product. Record ro
 | Area | Focus | Status |
 | --- | --- | --- |
 | Student planning | Multi-session planner, academic deadlines, custom requirements, course editing, grade/GPA scenarios, CSV and calendar exports | Implemented in main; deployment and verification pending |
-| University discovery | Search, shortlist and official resources for 13 institutions; public five-school starter research filter and quote comparison | Seven selected exact bachelor’s program references and self-reported school fit review in main; broader verified catalog, independent budget/transfer/accreditation data and browser verification remain open |
+| University discovery | Search, shortlist and official resources for 13 institutions; public five-school starter research filter and quote comparison | 19 selected bachelor’s program references across four institutions and self-reported school fit review in main; broader verified catalog, independent budget/transfer/accreditation data and browser verification remain open |
 | Transfer guidance | Sophia, CLEP and DSST candidates, transcript evaluation, duplicate review and savings scenarios | Expanded in main; more verified mappings planned |
 | Degree requirements | Four UMGC program references, saved catalog year, personal requirements, reviewed prerequisite-aware recommendations | Implemented in main; expand verified institutional and historical catalog coverage |
-| Beginner education discovery | Nine-stage student journey, weighted career discovery, obstacle-aware readiness roadmap, personalized admissions navigator, commissioning counseling preparation, 42-term glossary, duty-station directory, transfer worksheet, workload and PCS continuity | Implemented in main; browser verification and expanded coverage pending |
+| Beginner education discovery | Nine-stage student journey, nine-record Army/Air Force occupation starter search, six civilian career examples, weighted career discovery, obstacle-aware readiness roadmap and downloadable action checklist, personalized admissions navigator, commissioning counseling preparation, 42-term glossary, duty-station directory, transfer worksheet, workload and PCS continuity | Implemented in main; browser verification and expanded coverage pending |
 | Education benefits | Affiliation-based official benefit resources, funding gap calculator, TA walkthrough, spouse education pathways and scholarship tracker | Implemented in main; expand branch-specific guidance |
 | Trust and account lifecycle | Policy approval, signup hook, retention and tested self-service deletion | Open |
 | Release readiness | Browser accessibility, live authentication, account isolation and cloud-save verification | Open |
@@ -28,7 +28,7 @@ MilGrad is maintained as a single continuously improving beta product. Record ro
 8. Complete courses.
 9. Graduate.
 
-Career discovery and readiness are the immediate priorities. The current matching uses self-selected work areas, interests and goals; exact MOS/AFSC/rating crosswalk is an external official research link, not an integrated database. Expand verified degree-level school coverage, exact occupation crosswalk integration, and deeper readiness personalization next. The admissions navigator and user-entered school fit review are implemented in main but not production verified. Do not treat source implementation as production verification; broaden invitations only after documented release acceptance.
+Career discovery and readiness are the immediate priorities. The current matching uses self-selected work areas, interests and goals; nine selected Army/Air Force codes have a local starter search, but the full MOS/AFSC/rating crosswalk remains an external official research link. Expand verified school coverage, other service occupation codes, and independent policy/benefit evidence next. The admissions navigator and user-entered school fit review are implemented in main but not production verified. Do not treat source implementation as production verification; broaden invitations only after documented release acceptance.
 
 ## Principles
 
