@@ -2,6 +2,26 @@
 
 MilGrad is continuously maintained as one beta application. Routine updates are recorded by date; historical version names below are retained for traceability. Not every commit has been deployed publicly.
 
+## November 27, 2026 — Academic intelligence and platform tools
+
+**Status:** Committed to main; hosting deployment and end-to-end browser verification pending.
+
+- Added UMGC Psychology, Cybersecurity Technology and Accounting 2026–27 published major outlines, credit-category comparison, source links and guarded checklist import. Catalog year selection is saved; other years remain reference-only pending verification.
+- Added 15 selected Sophia–UMGC equivalencies with actual listed credit values, including labs and calculus.
+- Added 25 selected UMGC CLEP and DSST exam mappings with published scores, levels and applicable exam-date caveats, searchable by exam type or course code. Study.com resource links included. Candidate imports do not award credit and prevent duplicate tracked course codes.
+- Added military transcript evaluation checklist, potential duplicate-title alerts and graduation readiness review.
+- Added saved course readiness reviews, manually recorded prerequisite codes, linked personal requirements, workload limits, prioritization strategies and next-session shortlist transfer. Course changes invalidate readiness reviews. Recommendations are deterministic and advisor-review dependent, not AI-generated academic decisions.
+- Added remaining gross tuition and transfer savings scenarios bounded by known residency and upper-level gaps; excludes term-based pricing and aid.
+- Added global tool search, stage-aware first-use guides, private JSON archive export, home-screen installation guidance, manifest and scalable icon. Browser install support varies; no offline caching or service worker.
+- Added gated feedback responses and administrator-only aggregate status counts. The migration was applied to existing production and staging databases; no new project or table was created. Anonymous response access and summary execution are blocked; existing production counts remained 4 accounts and 2 plans.
+- Feedback activation and permanent deletion remain disabled; administrator identity/designation, privacy approval, live isolation and end-to-end tests remain outstanding. Broader institution and historical catalog coverage, full platform statistics and installability validation remain future work.
+- All 15 inline JavaScript blocks parsed successfully; no full browser testing performed.
+
+### Academic reference sources checked November 27, 2026
+
+- [UMGC Psychology](https://www.umgc.edu/online-degrees/bachelors/psychology), [Cybersecurity Technology](https://www.umgc.edu/online-degrees/bachelors/cybersecurity-technology), [Accounting](https://www.umgc.edu/online-degrees/bachelors/accounting), [degree requirements](https://www.umgc.edu/online-degrees/bachelors/requirements).
+- [Sophia UMGC partner table](https://umgc.sophia.org/), [UMGC CLEP](https://www.umgc.edu/transfers-and-credits/fast-paths-to-credit/credit-by-exam/clep), [UMGC DSST](https://www.umgc.edu/transfers-and-credits/fast-paths-to-credit/credit-by-exam/dsst), [Military OneSource JST guidance](https://www.militaryonesource.mil/benefits/joint-services-transcript/).
+
 ## November 27, 2026 — Academic planning and feedback development batch
 
 Thirty scoped enhancements were implemented in main. These are functional enhancements, not thirty independent releases. Hosting deployment and browser acceptance checks are pending; the feedback UI remains disabled by configuration until privacy review and administrator designation are completed.
