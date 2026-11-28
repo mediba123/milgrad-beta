@@ -2,6 +2,13 @@
 
 MilGrad is continuously maintained as one beta application. Routine updates are recorded by date; historical version names below are retained for traceability. Not every commit has been deployed publicly.
 
+## November 27, 2026 — Inactivity sign-out
+
+- Added a two-hour browser inactivity limit with a warning five minutes before sign-out.
+- Genuine visible-page interactions extend the timer; token refreshes and automatic saves do not.
+- A local session-specific activity marker supports reloads and tabs sharing the same browser storage. Expiry immediately clears the private workspace and attempts Supabase local-scope sign-out. Unconfirmed cloud edits may be lost.
+- Eight mocked timer checks passed; live browser and offline behavior still need verification. This is not a server-enforced inactivity policy; sleeping tabs are checked when execution resumes. No paid Supabase feature was added.
+
 ## November 27, 2026 — Academic intelligence and platform tools
 
 **Status:** Committed to main; hosting deployment and end-to-end browser verification pending.
