@@ -2,6 +2,13 @@
 
 MilGrad is continuously maintained as one beta application. Routine updates are recorded by date; historical version names below are retained for traceability. Not every commit has been deployed publicly.
 
+## November 28, 2026 — Graduation pathways, affordability and advisor preparation
+
+- Added a public graduation accelerator comparing current pace, faster school-only pace and conditional transfer-assisted pace. Uses confirmed applicable credits, remaining mandatory institutional credits, verified overlap, remaining transfer allowance, school/funding limit, study hours and session frequency. Unknown or inconsistent audit inputs block the estimate; unconfirmed transfer credits are never counted as earned.
+- Added full remaining-degree affordability scenarios for per-credit and per-paid-term tuition, fees, materials, alternative coursework costs, confirmed and possible non-loan aid, and personal budget gap. Transfer-route estimates can populate the credit-based cost calculator, but do not assume prices or approved funding.
+- Added tailored academic advisor agendas for four audiences, four education stages, five goals and six obstacles, plus copyable reports. Linked all three tools from the public education hub and signed-in Education Navigator without passing account data.
+- 24 isolated calculation/agenda checks and 8 static integration checks passed; 26 inline scripts parse across the three changed pages. No database, hosting allowlist or SEO metadata changes. Actual course availability, institutional approvals, browser interactions and deployment remain unverified.
+
 ## November 28, 2026 — Feedback administration and staging checks
 
 - Improved signed-in feedback inbox with category/status filtering, search by report reference, subject and message, clearer timestamps and report references. Search covers the latest 100 loaded reports.
