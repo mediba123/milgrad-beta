@@ -4,14 +4,14 @@ MilGrad is maintained as a single continuously improving beta product. Record ro
 
 | Area | Focus | Status |
 | --- | --- | --- |
-| Student planning | Requirement gaps, workload, timeline, affordability and next actions | Implemented in main; verification pending |
+| Student planning | Multi-session planner, academic deadlines, custom requirements, course editing, grade/GPA scenarios, CSV and calendar exports | Implemented in main; deployment and verification pending |
 | University discovery | Search, shortlist and official resources for 13 institutions | Implemented in main; expand coverage |
 | Transfer guidance | Official source directory, advisor draft, course filtering | Implemented in main; more verified program mappings planned |
 | Degree requirements | Expand catalog-year-specific templates and prerequisite guidance | Planned |
 | Education benefits | Affiliation-based official benefit resources, aid discovery and funding gap calculator | Implemented in main; expand branch-specific guidance |
 | Trust and account lifecycle | Policy approval, signup hook, retention and tested self-service deletion | Open |
 | Release readiness | Browser accessibility, live authentication, account isolation and cloud-save verification | Open |
-| Feedback administration | Private feedback inbox and restricted admin membership | Separate development work; not enabled in main |
+| Feedback administration | Private feedback form, submission history, scoped admin inbox and status filtering | Integrated in main; activation gated, admin designation pending |
 | Future exploration | Installable app, secure transcript workflows, intelligent guidance | Planned; requires separate privacy and infrastructure decisions |
 
 ## Principles
