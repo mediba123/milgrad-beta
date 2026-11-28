@@ -2,6 +2,15 @@
 
 MilGrad is continuously maintained as one beta application. Routine updates are recorded by date; historical version names below are retained for traceability. Not every commit has been deployed publicly.
 
+## November 27, 2026 — Search discovery and public education guides
+
+- Improved the homepage title, meta description, canonical URL, social sharing text, and WebSite structured data.
+- Added four public, static, responsive guides covering military education planning, military transfer credits, tuition assistance and college funding, and graduation planning. Each includes a unique title and description, official resource links and related guide links.
+- Added robots.txt and a five-URL XML sitemap. The staging folder is excluded from the sitemap and disallowed for crawling; this does not guarantee deindexing or access control.
+- Updated the main-only deployment allowlist and rollback backups for all seven SEO files. No Supabase changes, tracking scripts or new service charges.
+- Verified the source titles, descriptions, canonical URLs, sitemap entries, homepage links, structured data JSON and deployment file entries. Fifteen existing executable scripts passed syntax parsing.
+- Namecheap deployment, live HTTP checks, Search Console ownership verification and indexing remain pending. Google rankings and social previews are not guaranteed. The public homepage could not be fetched through the web tool during this review.
+
 ## November 27, 2026 — Inactivity sign-out
 
 - Added a two-hour browser inactivity limit with a warning five minutes before sign-out.
