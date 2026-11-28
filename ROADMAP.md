@@ -5,9 +5,10 @@ MilGrad is maintained as a single continuously improving beta product. Record ro
 | Area | Focus | Status |
 | --- | --- | --- |
 | Student planning | Multi-session planner, academic deadlines, custom requirements, course editing, grade/GPA scenarios, CSV and calendar exports | Implemented in main; deployment and verification pending |
-| University discovery | Search, shortlist and official resources for 13 institutions | Implemented in main; expand coverage |
+| University discovery | Search, shortlist and official resources for 13 institutions; public five-school starter research filter and quote comparison | Implemented in main; expand verified degree-level coverage |
 | Transfer guidance | Sophia, CLEP and DSST candidates, transcript evaluation, duplicate review and savings scenarios | Expanded in main; more verified mappings planned |
 | Degree requirements | Four UMGC program references, saved catalog year, personal requirements, reviewed prerequisite-aware recommendations | Implemented in main; expand verified institutional and historical catalog coverage |
+| Beginner education discovery | Public readiness roadmap, career interests, admissions, commissioning, glossary and duty-station directory | Implemented in main; browser verification and expanded coverage pending |
 | Education benefits | Affiliation-based official benefit resources, aid discovery and funding gap calculator | Implemented in main; expand branch-specific guidance |
 | Trust and account lifecycle | Policy approval, signup hook, retention and tested self-service deletion | Open |
 | Release readiness | Browser accessibility, live authentication, account isolation and cloud-save verification | Open |
