@@ -4,7 +4,7 @@
 
 Independent education planning software built around military life.
 
-**Status:** MilGrad beta · continuously improved · latest source update November 27, 2026; hosting verification pending
+**Development status:** Beta · continuously improved · latest source update November 27, 2026; hosting verification pending
 
 [Visit MilGrad](https://mymilgrad.com/) · [Development history](CHANGELOG.md) · [Roadmap](ROADMAP.md) · [Testing](TESTING.md) · [Security](SECURITY.md) · [Architecture](docs/ARCHITECTURE.md)
 
@@ -46,7 +46,7 @@ This is an iterative, AI-assisted software project. The project owner defines pr
 
 ## Release status
 
-MilGrad uses one continuously maintained beta application on `main`. Routine updates are recorded by date in [CHANGELOG.md](CHANGELOG.md), not given new marketing version numbers. Historical versions remain part of the development record. Larger releases may be named separately at the owner's discretion. Namecheap deployment and live verification of the latest code remain pending. Feedback administration, responses and aggregate feedback counts are integrated in the source but remain disabled in production configuration pending privacy review and administrator designation. The home-screen manifest is online-only; installation support and end-to-end browser behavior remain unverified.
+MilGrad is the permanent public product name. Beta describes its current development status, not its brand. The application is continuously maintained on `main`. Routine updates are recorded by date in [CHANGELOG.md](CHANGELOG.md), not given new marketing version numbers. Historical versions remain part of the development record. Larger releases may be named separately at the owner's discretion. Namecheap deployment and live verification of the latest code remain pending. Feedback administration, responses and aggregate feedback counts are integrated in the source but remain disabled in production configuration pending privacy review and administrator designation. The home-screen manifest is online-only; installation support and end-to-end browser behavior remain unverified.
 
 Use fictional or non-sensitive academic data during testing. The privacy notice and security controls remain under review. Do not submit transcripts, government identifiers or operational details. This project makes no claim of legal compliance certification or a completed security audit.
 
