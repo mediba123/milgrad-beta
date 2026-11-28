@@ -1,21 +1,25 @@
 # Product roadmap
 
-Priorities are provisional and evolve with usability feedback. No delivery dates are promised.
+MilGrad is maintained as a single continuously improving beta product. Record routine enhancements by date; retain historical release labels for traceability. Priorities evolve with feedback, and no delivery dates are promised.
 
-| Phase | Focus | Status |
+| Area | Focus | Status |
 | --- | --- | --- |
-| V7.1 | Auth reliability, privacy safeguards and staging validation | Candidate |
-| Release readiness | Live auth, account isolation, privacy review, dependency security and licenses | Open |
-| Trust and account lifecycle | Terms, versioned consent, deletion and retention procedures, security reporting | Planned |
-| Product feedback | Structured feedback, issue triage and privacy-conscious aggregate metrics | Planned |
-| Academic intelligence | More verified university catalogs, transfer mappings and degree requirements | Planned |
-| Student experience | Accessibility, mobile browser compatibility, deadline and planning improvements | Planned |
-| Future exploration | Secure transcript workflows, installable app and intelligent planning assistance | Not committed |
+| Student planning | Requirement gaps, workload, timeline, affordability and next actions | Implemented in main; verification pending |
+| University discovery | Search, shortlist and official resources for 13 institutions | Implemented in main; expand coverage |
+| Transfer guidance | Official source directory, advisor draft, course filtering | Implemented in main; more verified program mappings planned |
+| Degree requirements | Expand catalog-year-specific templates and prerequisite guidance | Planned |
+| Education benefits | Branch-specific official guidance and user-verified funding scenarios | Planned |
+| Trust and account lifecycle | Policy approval, signup hook, retention and tested self-service deletion | Open |
+| Release readiness | Browser accessibility, live authentication, account isolation and cloud-save verification | Open |
+| Feedback administration | Private feedback inbox and restricted admin membership | Separate development work; not enabled in main |
+| Future exploration | Installable app, secure transcript workflows, intelligent guidance | Planned; requires separate privacy and infrastructure decisions |
 
 ## Principles
 
-- Keep core planning accessible and useful to beginners.
+- Maintain one product identity and a dated changelog rather than renaming the application for every update.
+- Keep core planning free, useful to beginners, and as browser-based as practical.
+- Use Supabase for authentication and existing cloud storage; avoid unnecessary infrastructure expansion.
 - Distinguish confirmed credits from estimates; verify program details against official sources.
 - Avoid invasive tracking and unnecessary personal data collection.
-- Prefer staged changes, reproducible testing and clear release notes over feature volume.
+- Keep sensitive features behind release gates until verified.
 - Keep beta data fictional or non-sensitive until live security checks are complete.
