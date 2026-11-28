@@ -2,6 +2,14 @@
 
 MilGrad is continuously maintained as one beta application. Routine updates are recorded by date; historical version names below are retained for traceability. Not every commit has been deployed publicly.
 
+## November 28, 2026 — Academic recovery, civilian transition and career development
+
+- Added 4.0-scale GPA recovery estimates using cumulative GPA-bearing credits, projected grades, required future GPA and attainable target checks. Grade replacement, institutional rounding, academic standing and aid eligibility require school review.
+- Added military-to-civilian transition checklist covering three horizons, eight career interests and three education objectives; 72 combinations. Added seven credential research fields and five issuer-linked named credentials. Added six service-specific promotion education reference guides without estimating promotion points or eligibility.
+- Expanded official transfer policy directory by four institutions (SNHU, TESU, Excelsior, Liberty), bringing public policy summaries to eight institutions, and added two specific degree records for 21 total. No new course-level equivalencies claimed; policy ceilings are not awarded credits.
+- Added academic-plan-aware next-action reminders to the signed-in degree overview and support links in Education Navigator. Uses current in-memory plan, no added storage or account data passed to public tools.
+- 28 isolated/static checks passed; 30 inline scripts parse across four modified pages. Official branch, institution and issuer sources consulted. Browser and production functionality remain unverified; no database or SEO changes.
+
 ## November 28, 2026 — Graduation pathways, affordability and advisor preparation
 
 - Added a public graduation accelerator comparing current pace, faster school-only pace and conditional transfer-assisted pace. Uses confirmed applicable credits, remaining mandatory institutional credits, verified overlap, remaining transfer allowance, school/funding limit, study hours and session frequency. Unknown or inconsistent audit inputs block the estimate; unconfirmed transfer credits are never counted as earned.
