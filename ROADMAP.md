@@ -4,9 +4,9 @@ MilGrad is maintained as a single continuously improving beta product. Record ro
 
 | Area | Focus | Status |
 | --- | --- | --- |
-| Student planning | Multi-session planner, academic deadlines, custom requirements, course editing, grade/GPA scenarios, CSV and calendar exports | Implemented in main; deployment and verification pending |
+| Student planning | Multi-session planner, academic deadlines, custom requirements, course editing, grade/GPA scenarios, CSV and calendar exports; public graduation pathway, affordability and advisor agenda tools | Implemented in main; deployment and verification pending |
 | University discovery | Search, shortlist and official resources for 13 institutions; public five-school starter research filter and quote comparison | 19 selected bachelor’s program references, four source-linked tuition/transfer policy summaries and three-school evidence-based comparison in main; broader catalog and browser verification remain open |
-| Transfer guidance | Sophia, CLEP and DSST candidates, transcript evaluation, duplicate review and savings scenarios | Expanded in main; more verified mappings planned |
+| Transfer guidance | Sophia, CLEP and DSST candidates, transcript evaluation, duplicate review and savings scenarios | Expanded in main; modeled transfer pathway respects entered remaining institutional minimum and transfer cap; more verified mappings planned |
 | Degree requirements | Four UMGC program references, saved catalog year, personal requirements, reviewed prerequisite-aware recommendations | Implemented in main; expand verified institutional and historical catalog coverage |
 | Beginner education discovery | Nine-stage student journey, 20-record six-branch occupation starter search, six civilian career examples, weighted career discovery, four-question entry guide, obstacle-aware readiness roadmap and downloadable action checklist, personalized admissions navigator, commissioning counseling preparation, 42-term glossary, duty-station directory, transfer worksheet, workload, PCS continuity and first-semester checklist | Implemented in main; browser verification and expanded coverage pending |
 | Education benefits | Affiliation-based official benefit resources, funding gap calculator, TA walkthrough, spouse education pathways and scholarship tracker | Implemented in main; expand branch-specific guidance |
