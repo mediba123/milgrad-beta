@@ -4,7 +4,7 @@
 
 Independent education planning software built around military life.
 
-**Status:** Controlled beta · V7 reported live · V7.1 staging candidate
+**Status:** Controlled beta · V7.1 merged · V7.2 planning update committed; hosting verification pending
 
 [Visit MilGrad](https://mymilgrad.com/) · [Development history](CHANGELOG.md) · [Roadmap](ROADMAP.md) · [Testing](TESTING.md) · [Security](SECURITY.md) · [Architecture](docs/ARCHITECTURE.md)
 
@@ -46,7 +46,7 @@ This is an iterative, AI-assisted software project. The project owner defines pr
 
 ## Release status
 
-V7 is the current reported production beta; V7.1 is a candidate on a separate development branch ([draft pull request #1](https://github.com/mediba123/milgrad-beta/pull/1)).
+V7.1 was merged into main ([pull request #1](https://github.com/mediba123/milgrad-beta/pull/1)). V7.2 adds client-side requirement, graduation timeline, affordability and workload comparisons. Namecheap deployment and live verification remain pending. Feedback administration is being developed separately; it is not enabled on the main website.
 
 Use fictional or non-sensitive academic data during testing. The privacy notice and security controls remain under review. Do not submit transcripts, government identifiers or operational details. This project makes no claim of legal compliance certification or a completed security audit.
 
