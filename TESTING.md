@@ -50,6 +50,14 @@ Source logic checks are not end-to-end browser or live security tests.
 - [ ] Run the five fictional journeys on deployed mobile and desktop browsers; verify clipboard fallback, feedback clearing, guided assessment confirmation and first-semester checklist interactions.
 - [ ] Verify authentication and account isolation with dedicated test accounts before inviting substantially more users. Public testers should use fictional information.
 
+## November 28, 2026 — Feedback administration checks
+
+- [x] Production feedback table RLS and grants inspected read-only: anonymous access denied; ordinary users own-report policy; administrator membership separate; summary function security invoker. No administrator designated at review time.
+- [x] Staging transaction tested two fictional students and a fictional administrator: own report access, cross-account denial, non-admin update/summary denial, admin response/status and aggregate access, admin denial of other students' academic plans. Rolled back; zero test users, plans, memberships or feedback remained.
+- [x] Fifteen inline scripts parse; eleven isolated/static checks for inbox search, category/status, reset, plain-text display and staging/production flags passed.
+- [ ] Deploy isolated staging frontend and test real sign-in, reporting, reply, status updates and sign-out cleanup with disposable accounts.
+- [ ] Obtain explicit owner account designation, approve feedback data handling/retention, and verify production configuration before enabling live submissions.
+
 ## Acceptance checklist
 
 - [ ] New signup and verification with an external test email; duplicate signup handled without revealing account existence.
