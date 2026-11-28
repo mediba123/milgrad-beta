@@ -44,6 +44,12 @@ Source logic checks are not end-to-end browser or live security tests.
 - [ ] Real browser checks: guided-to-readiness handoff, school comparison, keyboard and mobile layout, download and clipboard. Live URL retrieval was unavailable through the web access used; source checks do not prove public deployment.
 - [ ] Verify exact deployed commit, official references, authenticated academic planner, account isolation and security before broader invitations.
 
+## November 28, 2026 — beta usability and first semester checks
+
+- [x] Thirteen isolated/static checks: sample scenario count and valid choices, feedback formatting, no network/storage in beta script, 16 checklist tasks, cross-link, nine return links, roadmap replacement confirmation, mobile contrast fix retained, unique IDs and internal anchors in both pages. Ten scripts parse.
+- [ ] Run the five fictional journeys on deployed mobile and desktop browsers; verify clipboard fallback, feedback clearing, guided assessment confirmation and first-semester checklist interactions.
+- [ ] Verify authentication and account isolation with dedicated test accounts before inviting substantially more users. Public testers should use fictional information.
+
 ## Acceptance checklist
 
 - [ ] New signup and verification with an external test email; duplicate signup handled without revealing account existence.
