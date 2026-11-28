@@ -2,6 +2,13 @@
 
 MilGrad is continuously maintained as one beta application. Routine updates are recorded by date; historical version names below are retained for traceability. Not every commit has been deployed publicly.
 
+## November 27, 2026 — Public transfer credit review worksheet
+
+- Added a no-account worksheet on the existing transfer credit guide for up to 40 candidate, pending, reported applicable and rejected/not-applicable learning records, with source, equivalency code, credit amount and requirement category.
+- Separate credit totals exclude incomplete and repeated-identifier entries. Different titles or codes may still overlap; users must reconcile with official degree audits.
+- Added copy and print advisor review reports, advisor questions and links from the education readiness hub. Entries stay in page memory; no database or new deployment files.
+- JavaScript syntax and DOM ID references checked; browser functionality and Namecheap deployment remain pending.
+
 ## November 27, 2026 — Education discovery and readiness hub
 
 - Added a public no-account-needed readiness assessment with personalized ordered steps, affiliation-aware official guidance, copyable roadmap and study-hour planning.
