@@ -64,6 +64,12 @@ Source logic checks are not end-to-end browser or live security tests.
 - [x] 8 integration checks: unique graduation-page IDs, internal anchors, three links each from hub and signed-in navigator, target IDs, deployment allowlist, route-to-cost handoff and no persistent storage/network calls in new tool logic. 26 inline scripts parse across the three pages.
 - [ ] Browser-check form entry, invalid input handling, mobile layout, copy fallback, navigation and route-to-cost handoff after deployment. Compare scenario output with official audits and real course sequences; estimated credit capacity is not an approved course plan or graduation date.
 
+## November 28, 2026 — Academic recovery and career development checks
+
+- [x] 28 isolated/static checks passed: GPA projection, required grades, attainable and unattainable targets, invalid/missing data, six branch guides, seven credential fields, four new transfer policies, 72 transition combinations, five dashboard action scenarios, degree record count, crosslinks, target IDs, unique IDs and internal anchors. 30 inline scripts parse across four changed pages.
+- [ ] Browser verification of new forms, responsive layout, links, dashboard changes after plan edits, account switching and sign-out. Compare GPA against official school transcript and repeat policy; verify course applicability and credential eligibility independently.
+- [ ] Production deployment and end-to-end authenticated checks remain outstanding. No new database or SEO changes.
+
 ## Acceptance checklist
 
 - [ ] New signup and verification with an external test email; duplicate signup handled without revealing account existence.
