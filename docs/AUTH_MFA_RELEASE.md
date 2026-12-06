@@ -1,0 +1,11 @@
+# MFA + social sign-in release checklist
+
+Draft candidate. Do not merge/deploy to production or lower the hosted minimum until the complete staging checklist passes.
+
+- In staging Supabase Authentication settings, enable TOTP enroll/verify. Keep production unchanged. Apply the candidate restrictive policies after verifying the staging schema and every SECURITY DEFINER RPC, view, storage bucket and Edge Function that can return private data; protect those separately where necessary.
+- Configure Google OAuth Web client and Apple Services ID/key via provider consoles and Supabase Authentication > Providers. Never commit secrets. Use the staging project's /auth/v1/callback as the provider callback, and allowlist the exact staging site redirect in Supabase. Repeat with production credentials and redirect only at release. Apple web OAuth needs a developer account and rotating client secret.
+- Review the existing before-user-created hook: OAuth cannot supply password-signup metadata. If enabled, do not disable it blindly. Design a trusted OAuth-specific exception paired with server-side policy gating, test no access without acceptance, and ensure pre-redirect age/terms consent. Existing hook may reject new OAuth users until this work is done.
+- Test signup, confirmation, TOTP enrollment, wrong code, sign-in, reload, multi-tab, logout, existing accounts, recovery (including lost authenticator), both OAuth providers, age/consent, linking/Apple relay emails, settings/password/email, idle timeout, and direct API calls at AAL1 vs AAL2. Verify the deployed client version and QR behavior. Password reset/email change and social-only account management need end-to-end validation; deletion is currently disabled.
+- Test policy RPC and all other privileged functions at AAL1/AAL2, and protect recovery paths. Provide a secure support process for lost MFA devices before enforcing it.
+- Only after the above pass, lower hosted password minimum to 8 in staging, re-test, then coordinate production cutover and rollback. Maintain email verification; enable breached-password protection if available, avoid composition rules, and preserve rate limits.
+- Frontend code is not proof of MFA enforcement. The production database and auth settings are not changed by this branch.
