@@ -6,8 +6,8 @@
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#f7f6f1",
-  "theme_color": "#102d38",
+  "background_color": "#101c29",
+  "theme_color": "#101c29",
   "icons": [
     {
       "src": "milgrad-icon.svg",
