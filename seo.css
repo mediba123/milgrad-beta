@@ -7,3 +7,17 @@ main nav{margin:20px 0;padding:0;max-width:none;line-height:1.65}main nav a{colo
 main nav.seo-breadcrumb{display:flex;align-items:center;flex-wrap:wrap;gap:6px;font-size:14px;margin:0 0 18px;color:#b6c3d0;line-height:1.5}main nav.seo-breadcrumb a{font-weight:600}main nav.seo-breadcrumb [aria-current=page]{overflow-wrap:anywhere}@media print{main nav.seo-breadcrumb{display:none}}
 
 @media print{body,body *{color:black!important;background:white!important}}
+
+/* Give each light panel its own foreground and form palette. */
+main :is(.mil-tool,.audit-tool,.plan-tool,.tool,.tile,.station,.finder){
+ color-scheme:light;color:#102d38;--teal:#00594e;overflow-wrap:anywhere
+}
+main :is(.mil-tool,.audit-tool,.plan-tool,.tool,.tile,.station,.finder) :is(input,select,textarea){
+ color:#102d38;background-color:white;border-color:#617977;accent-color:#00594e
+}
+main :is(.mil-tool,.audit-tool,.plan-tool,.tool,.tile,.station,.finder) ::placeholder{color:#52646b;opacity:1}
+main :is(.mil-tool,.audit-tool,.plan-tool,.tool,.tile,.station,.finder) a:not(.cta){color:#00594e;text-underline-offset:3px}
+main :is(.mil-tool,.audit-tool,.plan-tool,.tool,.tile,.station,.finder) :focus-visible{outline:3px solid #102d38;outline-offset:3px}
+main .muted{color:#c1cfdb}
+main :is(.mil-tool,.audit-tool,.plan-tool,.tool,.tile,.station,.finder) .muted{color:#435960}
+main :is(.mil-tool,.audit-tool,.plan-tool,.tool,.tile,.station,.finder) .cta{color:#fff;background:#00594e}
