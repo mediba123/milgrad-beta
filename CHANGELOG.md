@@ -2,6 +2,11 @@
 
 MilGrad is continuously maintained as one beta application. Routine updates are recorded by date; historical version names below are retained for traceability. Not every commit has been deployed publicly.
 
+## December 18, 2026 — Credit estimates and education guides
+
+- Added a free calculator with a pending-credit handoff for new plans, five new guides and expanded Army education resources.
+- Updated search descriptions, planner links and sitemap. Added optional aggregate reporting, weekly comparison SQL and isolated browser and database tests.
+
 ## November 28, 2026 — Student planning and opportunity tools
 
 - Added a public searchable starter index of eight selected UMGC Sophia, CLEP and DSST equivalencies, checked against published provider/university sources. No mappings are assumed for other institutions; credits remain candidates until accepted against the student's degree audit.
